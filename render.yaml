@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: carely
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-hosting.txt
+    startCommand: gunicorn main:app --bind 0.0.0.0:$PORT --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false

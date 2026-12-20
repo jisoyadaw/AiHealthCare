@@ -1,0 +1,29 @@
+[project]
+name = "aihealthcare"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=1.11.0",
+    "deepgram-sdk>=7.15.0",
+    "flask>=3.1.3",
+    "gradio>=6.30.0",
+    "groq>=1.7.0",
+    "mysql-connector-python>=26.10.0",
+    "opencv-python>=5.0.0.93",
+    "pyaudio>=0.2.14",
+    "pydub>=0.25.1",
+    "python-dotenv>=1.2.4",
+    "speechrecognition>=3.17.0",
+]
+
+[project.scripts]
+aihealthcare = "aihealthcare:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
